@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>London Bakers & Sweets</title>
+
+  <!-- bootsrap -->
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo/logo.png" alt="logo" class="logo me-2">
+        <span class="brand-text">London Bakers & Sweets</span>
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+              <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+              <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+              <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+              <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <li class="nav-item" id="nav-account">
+            <a class="nav-link" href="login.html"></a>
+          </li>
+          <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+              <i class="ri-shopping-cart-2-line"></i>
+              <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="margin-top: 85px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="homepageimages/chocolate.baner.gif" class="d-block w-100 " style="height: 450px;" alt="chocolate">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/cake.baner.gif" class="d-block w-100 " style="height: 450px;" alt="cake">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/bakery.baner.gif" class="d-block w-100 " style="height: 450px;" alt="bakery">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- product bar -->
+  <div id="stickyChocolates" class="sticky-chocolates">
+    <div class="container py-2">
+      <div class="row g-0 text-center"> <!-- g-0: removes column gap -->
+
+        <a href="#bakery" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name" i>Bakery Items</p>
+          </div>
+        </a>
+
+        <a href="#Cakes" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name">Cakes</p>
+          </div>
+        </a>
+
+        <a href="#Chocolates" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name">Chocolates</p>
+          </div>
+        </a>
+
+        <a href="#Gift Hampers" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name">Gift Hampers</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Hero section-->
+  <header class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-white">
+          <h1 class="display-4 fw-bold">London Bakers & Sweets</h1>
+          <p class="lead text-light">Handcrafted pastries, sweets & elegant gift hampers — delivered fresh.</p>
+          <a href="bakery.html#bakerys" class="btn btn-gold btn-lg me-2">Shop Bakery</a>
+          <a href="sweets.html#sweets" class="btn btn-outline-gold btn-lg">Explore Sweets</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FULL WIDTH PRODUCT CARD WITH TEXT ON RIGHT -->
+  <!-- FULL WIDTH RESPONSIVE PRODUCT CARD WITH TEXT ON RIGHT -->
+  <div class="col-12 mb-4 " id="firstCard">
+    <div class="row g-0 align-items-center product-card">
+
+      <!-- Left side image -->
+      <div class="col-lg-5">
+        <img src="bakeryimages/Spinach & Feta Croissant.jpg" alt="Spinach & Feta Croissant" class="img-fluid w-100 "
+          style="object-fit: cover; height: 300px;">
+      </div>
+
+      <!-- Right side text -->
+      <div class="col-lg-7 p-4">
+        <h2 class="product-title mb-3" id="bakery">Bakery Items</h2>
+        <p class="product-desc mb-0">
+          Step into a world of freshly baked goodness where every item is crafted with passion and precision.
+          From flaky, buttery croissants to soft, melt-in-your-mouth cookies, our bakery brings together
+          traditional recipes and modern flavors. Each creation is made using premium ingredients, ensuring
+          the perfect balance of taste and texture. Whether it’s a daily treat or a special indulgence, our
+          handcrafted pastries, cakes, and bread are designed to delight your senses and make every bite unforgettable.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+
+  </div>
+  </div>
+
+
+  <!-- bakery items -->
+
+  <!-- product cards 1 -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4 ">Bakery Items</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="bakeryimages/Ham & Cheese Croissant.jpg" alt="Ham & Cheese Croissant">
+              <span class="price-badge">$1.40</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Ham & Cheese Croissant</h5>
+              <p class="product-desc">Savory ham with melted cheese.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">95g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart"
+                  data-image="bakeryimages/Ham & Cheese Croissant.jpg" data-name="Ham & Cheese Croissant"
+                  data-price="1.40" data-weight="95g" data-nutrition="Calories 260; Fat 15g; Carbs 25g"
+                  data-secret="French butter" data-id="101">Add to
+                  cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- product cards 2-->
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="bakeryimages/Peanut Butter Cookies.jpg" alt="Peanut Butter Cookies">
+              <span class="price-badge">$2.40</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Peanut Butter Cookies</h5>
+              <p class="product-desc">Cookies – chewy, nutty & delicious.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">90g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart"
+                  data-image="bakeryimages/Peanut Butter Cookies.jpg" data-name="Peanut Butter Cookies"
+                  data-price="2.40" data-weight="90g" data-nutrition="Calories 420; Fat 28g; Carbs 40g"
+                  data-secret="Single-origin cacao" data-id="102">Add
+                  to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- product cards 3 -->
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="bakeryimages/Multigrain Bread.jpg" alt="Multigrain Bread">
+              <span class="price-badge">$3.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Multigrain Bread</h5>
+              <p class="product-desc">Herbed focaccia topped with olives.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">200g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-image="bakeryimages/Multigrain Bread.jpg"
+                  data-name="Multigrain Bread" data-price="3.00" data-weight="200g"
+                  data-nutrition="Calories 140; Fat 8g; Carbs 15g" data-secret="Rose water" data-id="103">Add to
+                  cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="bakery.html#bakerys" class="btn btn-gold btn-lg">More...</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- FULL WIDTH RESPONSIVE PRODUCT CARD WITH TEXT ON RIGHT -->
+  <div class="col-12 mb-4">
+    <div class="row g-0 align-items-center product-card">
+
+      <!-- Left side image -->
+      <div class="col-lg-5">
+        <img src="cakesimages/vegan-black-forest-cake.jpg" alt="Special Pastry" class="img-fluid w-100 "
+          style="object-fit: cover; height: 300px;">
+      </div>
+
+      <!-- Right side text -->
+      <div class="col-lg-7 p-4">
+        <h2 class="product-title  mb-3" id="Cakes">Cakes</h2>
+        <p class="product-desc mb-0">
+          “Our cakes are handcrafted masterpieces made to delight every sweet tooth.
+          From rich chocolate truffles to fruity layers and decadent drip cakes, each
+          creation is made with premium ingredients and baked with love. Whether you’re
+          celebrating a special occasion or simply indulging yourself, our cakes promise
+          an unforgettable taste experience in every bite. Soft, moist, and perfectly flavored
+          — each slice is a celebration of flavor and craftsmanship.”
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- cakes -->
+
+  <!-- product cards 4 -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4">Cakes</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="homepageimages/cake.jpg" alt="Classic Croissant">
+              <span class="price-badge">$2.50</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Truffle Cake</h5>
+              <p class="product-desc">cake is covered with a smooth dark chocolate ganache.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">60g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-image="homepageimages/cake.jpg"
+                  data-name="Classic Croissant" data-price="2.50" data-weight="60g"
+                  data-nutrition="Calories 260; Fat 15g; Carbs 25g" data-secret="French butter" data-id="104">Add to
+                  cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- product cards 5 -->
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="homepageimages/cake2.jpg" alt="Chocolate Tart">
+              <span class="price-badge">$6.50</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Raspberry Cake</h5>
+              <p class="product-desc">Frosted with smooth chocolate cream all around.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">120g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-image="homepageimages/cake2.jpg"
+                  data-name="Dark Chocolate Tart" data-price="6.50" data-weight="120g"
+                  data-nutrition="Calories 420; Fat 28g; Carbs 40g" data-secret="Single-origin cacao" data-id="105">Add
+                  to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- product cards 6 -->
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="homepageimages/cake3.jpg" alt="Rose Cookie">
+              <span class="price-badge">$1.80</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Oreo Mocha Drip Cake</h5>
+              <p class="product-desc">Decorated with a rich dark chocolate drip on one side.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">35g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-image="homepageimages/cake3.jpg"
+                  data-id="106" data-name="Chocolate Cake" data-price="15" data-weight="60g"
+                  data-nutrition="Calories 260; Fat 15g; Carbs 25g" data-secret="French butter">
+                  Add to Cart
+                </button>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-2">
+        <a href="cake.html#cakes" class="btn btn-gold btn-lg">More...</a>
+      </div>
+    </div>
+
+
+  </section>
+
+
+
+  <!-- FULL WIDTH RESPONSIVE PRODUCT CARD WITH TEXT ON RIGHT -->
+  <div class="col-12 mb-4">
+    <div class="row g-0 align-items-center product-card">
+
+      <!-- Left side image -->
+      <div class="col-lg-5">
+        <img src="homepageimages/chocolatebanner.png" alt="Special Pastry" class="img-fluid w-100 h-100"
+          style="object-fit: cover;">
+      </div>
+
+      <!-- Right side text -->
+      <div class="col-lg-7 p-4">
+        <h2 class="product-title mb-3" id="Chocolates">Chocolates</h2>
+        <p class="product-desc mb-0">
+          “Discover the world of fine chocolates crafted for true indulgence. Each box
+          is filled with premium, hand-selected chocolates, combining rich flavors, smooth
+          textures, and exquisite designs. From dark, velvety ganaches to creamy milk
+          chocolates and artisanal truffles, our chocolates are perfect for gifting or
+          treating yourself. Every bite is a journey of flavor, crafted with passion and
+          the finest ingredients to make every moment special.”
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- product cards 7 -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4">Chocolates</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="chocolateimages/peanutchoco.jpg" alt="Classic Croissant">
+              <span class="price-badge">$7.5</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Rum Chocolate</h5>
+              <p class="product-desc">Milk chocolate infused with a hint of premium rum.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">55g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-image="chocolateimages/peanutchoco.jpg"
+                  data-name="Rum Chocolate" data-price="7.5" data-weight="55g"
+                  data-nutrition="Calories 260; Fat 15g; Carbs 25g" data-secret="French butter" data-id="107">Add to
+                  cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- product cards 8 -->
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="chocolateimages/caramelchocolate.png" alt="Chocolate Tart">
+              <span class="price-badge">$5.50</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Caramel Chocolate</h5>
+              <p class="product-desc">Smooth chocolate filled with rich caramel center.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">55g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart"
+                  data-image="chocolateimages/caramelchocolate.png" data-name="Caramel Chocolate" data-price="5.50"
+                  data-weight="55g" data-nutrition="Calories 420; Fat 28g; Carbs 40g" data-secret="Single-origin cacao"
+                  data-id="108">Add
+                  to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- product cards 9 -->
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="chocolateimages/rum.jpg" alt="Rose Cookie">
+              <span class="price-badge">$6.90</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Peanut Chocolate</h5>
+              <p class="product-desc">Crunchy peanut pieces in smooth chocolate.</p>
+              <div class="d-flex align-items-center">
+                <span class="muted small">60g</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-image="chocolateimages/rum.jpg"
+                  data-id="109" data-name="Peanut Chocolate" data-price="15" data-weight="60g"
+                  data-nutrition="Calories 260; Fat 15g; Carbs 25g" data-secret="French butter">
+                  Add to Cart
+                </button>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  <div class="text-center mt-4">
+    <a href="chocolate.html#choclates" class="btn btn-gold btn-lg">More...</a>
+  </div>
+
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title mb-4" id="Gift Hampers">Gift Hampers</h2>
+
+      <!-- Default effect -->
+      <div id="Breads" class="product-banner">
+        <img src="hamperimages/dryfruit.jpg" alt="Banner image">
+        <div class="banner-overlay"></div>
+        <div class="golden-shine"></div>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/dryfruit.jpg" alt="Organic Delight Hamper"><span
+                class="price-badge">$50.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Organic Delight Hamper</h5>
+              <p class="product-desc">Organic snacks, granola, dried fruits, and herbal teas.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.8kg</li>
+                <li>Includes: 18 items</li>
+                <li>Secret: Certified organic ingredients</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$50.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Organic Delight Hamper" data-price="50.00"
+                  data-id="110" data-weight="1.8kg" data-nutrition="Varies"
+                  data-secret="Certified organic ingredients">Add to
+                  cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/coffee.jpg" alt="Coffee Lover Hamper"><span
+                class="price-badge">$42.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Coffee Lover Hamper</h5>
+              <p class="product-desc">Selection of premium coffees, biscuits, and chocolate.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Includes: 15 items</li>
+                <li>Secret: Single-origin beans</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$42.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="111" data-name="Coffee Lover Hamper"
+                  data-price="42.00" data-weight="1.5kg" data-nutrition="Varies" data-secret="Single-origin beans">Add
+                  to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/gourmet.jpg" alt="Gourmet Snack Hamper"><span
+                class="price-badge">$48.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Gourmet Snack Hamper</h5>
+              <p class="product-desc">Savory and sweet snacks, nuts, and artisanal treats.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Handmade treats</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$48.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="112" data-name="Gourmet Snack Hamper"
+                  data-price="48.00" data-weight="2kg" data-nutrition="Varies" data-secret="Handmade treats">Add to
+                  cart</button></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <div class="text-center mt-4">
+    <a href="hampers.html#hampers" class="btn btn-gold btn-lg">More...</a>
+  </div>
+
+
+
+
+
+
+
+  <div id="stickyArrow" class="d-none">
+    <a href="#">
+      <img src="homepageimages/arrow.png" alt="" class="bg-gold img-fluid" style="width: 40px; height: 40px;">
+    </a>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+
+
+  <!-- scripts -->
+  <script src="jquery-3.7.1.js"></script>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>

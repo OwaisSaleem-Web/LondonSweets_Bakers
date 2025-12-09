@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — London Bakers & Sweets</title>
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="logo/logo.png" alt="logo" class="logo me-2">
+      <span class="brand-text">London Bakers & Sweets</span>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+            <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+            <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+            <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+            <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item" id="nav-account">
+          <a class="nav-link" href="login.html"></a>
+        </li>
+        <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+            <i class="ri-shopping-cart-2-line"></i>
+            <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+  <main class="py-5" style="padding-top:80px !important;">
+
+    <div class="container">
+      <h2 class="text-white mb-4">Your Cart</h2>
+      <div id="cart-items"></div>
+      <div class="d-flex justify-content-between align-items-center mt-4">
+        <h4 class="text-white">Total: <span id="cart-total">USD 0.00</span></h4>
+        <div>
+          <button id="clear-cart" class="btn btn-outline-light me-2">Clear Cart</button>
+          <a href="checkout.html" id="checkout" class="btn btn-gold text-decoration-none text-reset">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="jquery-3.7.1.js"></script>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

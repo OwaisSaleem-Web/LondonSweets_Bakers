@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hampers — London Bakers & Sweets</title>
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="logo/logo.png" alt="logo" class="logo me-2">
+      <span class="brand-text">London Bakers & Sweets</span>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+            <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+            <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+            <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+            <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item" id="nav-account">
+          <a class="nav-link" href="login.html"></a>
+        </li>
+        <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+            <i class="ri-shopping-cart-2-line"></i>
+            <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="margin-top: 85px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="homepageimages/chocolate.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/cake.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/bakery.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <main class="py-5" id="hampers">
+    <div class="container">
+      <div class="hero text-center">
+        <div class="container">
+          <h1 class="display-4">Welcome to London Bakers & Sweets</h1>
+          <p class="lead">Indulge in the finest handcrafted bakery and sweet delights.</p>
+        </div>
+
+      </div>
+      <h2 class="section-title" id="firstCard">Gift Hampers</h2>
+      <div class="row g-4">
+
+        <!-- Item 1 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/chocoham.jpg" alt="Chocolate Deluxe Hamper"><span
+                class="price-badge">$45.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Deluxe Hamper</h5>
+              <p class="product-desc">Gourmet chocolates, truffles, and pralines.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Includes: 25 items</li>
+                <li>Secret: Handcrafted chocolates</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$45.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="137" data-name="Chocolate Deluxe Hamper" data-price="45.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Handcrafted chocolates">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/teahamper.jpg" alt="Luxury Tea Hamper"><span
+                class="price-badge">$38.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Luxury Tea Hamper</h5>
+              <p class="product-desc">Assortment of premium teas with cookies and honey sticks.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.2kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Organic teas</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$38.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="138" data-name="Luxury Tea Hamper" data-price="38.00"
+                  data-weight="1.2kg" data-nutrition="Varies" data-secret="Organic teas">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/bakeryhamper.jpg" alt="Bakery Favorites Hamper"><span
+                class="price-badge">$42.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Bakery Favorites Hamper</h5>
+              <p class="product-desc">Mix of muffins, croissants, scones, and sweet treats.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 30 items</li>
+                <li>Secret: Daily baked freshness</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$42.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="139" data-name="Bakery Favorites Hamper" data-price="42.00"
+                  data-weight="2kg" data-nutrition="Varies" data-secret="Daily baked freshness">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/nuts.jpg" alt="Fruit & Nut Hamper"><span
+                class="price-badge">$40.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Fruit & Nut Hamper</h5>
+              <p class="product-desc">Dried fruits, nuts, and artisanal chocolate bars.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Hand-roasted nuts</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$40.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="140" data-name="Fruit & Nut Hamper" data-price="40.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Hand-roasted nuts">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/cheese.jpg" alt="Gourmet Cheese Hamper"><span
+                class="price-badge">$55.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Gourmet Cheese Hamper</h5>
+              <p class="product-desc">Assorted cheeses, crackers, and chutneys.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.8kg</li>
+                <li>Includes: 15 items</li>
+                <li>Secret: Imported artisan cheeses</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$55.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="141" data-name="Gourmet Cheese Hamper" data-price="55.00"
+                  data-weight="1.8kg" data-nutrition="Varies" data-secret="Imported artisan cheeses">Add to
+                  cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/wine.jpg" alt="Chocolate & Wine Hamper"><span
+                class="price-badge">$65.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate & Wine Hamper</h5>
+              <p class="product-desc">Fine wines paired with luxurious chocolates.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 12 items</li>
+                <li>Secret: Curated wine pairing</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$65.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="142" data-name="Chocolate & Wine Hamper" data-price="65.00"
+                  data-weight="2kg" data-nutrition="Varies" data-secret="Curated wine pairing">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/biscuits.jpg" alt="Tea & Biscuit Hamper"><span
+                class="price-badge">$35.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Tea & Biscuit Hamper</h5>
+              <p class="product-desc">Variety of teas and biscuits for perfect afternoon tea.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.2kg</li>
+                <li>Includes: 15 items</li>
+                <li>Secret: Handcrafted biscuits</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$35.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="143" data-name="Tea & Biscuit Hamper" data-price="35.00"
+                  data-weight="1.2kg" data-nutrition="Varies" data-secret="Handcrafted biscuits">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/cookie.jpg" alt="Luxury Cookie Hamper"><span
+                class="price-badge">$37.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Luxury Cookie Hamper</h5>
+              <p class="product-desc">Gourmet cookies with a selection of jams and spreads.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.3kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Belgian chocolate chunks</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$37.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Luxury Cookie Hamper" data-price="37.00"
+                  data-weight="1.3kg" data-nutrition="Varies" data-id="144" data-secret="Belgian chocolate chunks">Add to
+                  cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/cakeham.jpg" alt="Festive Treats Hamper"><span
+                class="price-badge">$50.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Festive Treats Hamper</h5>
+              <p class="product-desc">Assorted festive treats, chocolates, and cakes.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 25 items</li>
+                <li>Secret: Seasonal flavors</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$50.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Festive Treats Hamper" data-price="50.00"
+                  data-weight="2kg" data-nutrition="Varies" data-id="145" data-secret="Seasonal flavors">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/gourmet.jpg" alt="Gourmet Snack Hamper"><span
+                class="price-badge">$48.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Gourmet Snack Hamper</h5>
+              <p class="product-desc">Savory and sweet snacks, nuts, and artisanal treats.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Handmade treats</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$48.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Gourmet Snack Hamper" data-price="48.00"
+                  data-weight="2kg" data-nutrition="Varies" data-id="146" data-secret="Handmade treats">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+        <!-- Item 11 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/coffee.jpg" alt="Coffee Lover Hamper"><span
+                class="price-badge">$42.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Coffee Lover Hamper</h5>
+              <p class="product-desc">Selection of premium coffees, biscuits, and chocolate.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Includes: 15 items</li>
+                <li>Secret: Single-origin beans</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$42.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-id="147" data-name="Coffee Lover Hamper" data-price="42.00"
+                  data-weight="1.5kg" data-nutrition="Varies"  data-secret="Single-origin beans">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 12 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/dryfruit.jpg" alt="Organic Delight Hamper"><span
+                class="price-badge">$50.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Organic Delight Hamper</h5>
+              <p class="product-desc">Organic snacks, granola, dried fruits, and herbal teas.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.8kg</li>
+                <li>Includes: 18 items</li>
+                <li>Secret: Certified organic ingredients</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$50.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="148" data-name="Organic Delight Hamper" data-price="50.00"
+                  data-weight="1.8kg" data-nutrition="Varies" data-secret="Certified organic ingredients">Add to
+                  cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 13 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/mini.jpg" alt="Mini Sweet Hamper"><span
+                class="price-badge">$30.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Mini Sweet Hamper</h5>
+              <p class="product-desc">Small assortment of candies, chocolates, and biscuits.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1kg</li>
+                <li>Includes: 12 items</li>
+                <li>Secret: Hand-packed selection</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$30.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="149" data-name="Mini Sweet Hamper" data-price="30.00"
+                  data-weight="1kg" data-nutrition="Varies" data-secret="Hand-packed selection">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 14 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/deluxenut.jpg" alt="Deluxe Nut Hamper"><span
+                class="price-badge">$48.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Deluxe Nut Hamper</h5>
+              <p class="product-desc">Chocolate-covered almonds, and peanut brittle.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.7kg</li>
+                <li>Includes: 18 items</li>
+                <li>Secret: Artisan roasting</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$48.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Deluxe Nut Hamper" data-price="48.00"
+                  data-weight="1.7kg" data-nutrition="Varies"  data-id="150" data-secret="Artisan roasting">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 15 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/fruitss.jpg" alt="Seasonal Fruit Hamper"><span
+                class="price-badge">$55.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Seasonal Fruit Hamper</h5>
+              <p class="product-desc">Fresh fruits of the season packed beautifully.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Hand-picked quality</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$55.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="151" data-name="Seasonal Fruit Hamper" data-price="55.00"
+                  data-weight="2kg" data-nutrition="Varies" data-secret="Hand-picked quality">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 16 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/nutty.jfif" alt="Chocolate & Nuts Hamper"><span
+                class="price-badge">$52.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate & Nuts Hamper</h5>
+              <p class="product-desc">Decadent chocolate bars and assorted nuts for gifting.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.9kg</li>
+                <li>Includes: 22 items</li>
+                <li>Secret: Belgian chocolate</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$52.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="152" data-name="Chocolate & Nuts Hamper" data-price="52.00"
+                  data-weight="1.9kg" data-nutrition="Varies" data-secret="Belgian chocolate">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 17 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/miniii.jpg" alt="Mini Treat Hamper"><span
+                class="price-badge">$33.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Mini Treat Hamper</h5>
+              <p class="product-desc">Small sweets, chocolates, and mini cakes.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.2kg</li>
+                <li>Includes: 12 items</li>
+                <li>Secret: Assorted mini treats</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$33.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="153" data-name="Mini Treat Hamper" data-price="33.00"
+                  data-weight="1.2kg" data-nutrition="Varies" data-secret="Assorted mini treats">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 18 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/jumbo.jpg" alt="Luxury Chocolate Hamper"><span
+                class="price-badge">$60.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Luxury Chocolate Hamper</h5>
+              <p class="product-desc">Premium handcrafted chocolates and truffles.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.8kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Cocoa-rich ganache</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$60.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="154" data-name="Luxury Chocolate Hamper" data-price="60.00"
+                  data-weight="1.8kg" data-nutrition="Varies" data-secret="Cocoa-rich ganache">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 19 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/savory.jpg" alt="Sweet & Savory Hamper"><span
+                class="price-badge">$47.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Sweet & Savory Hamper</h5>
+              <p class="product-desc">Mix of sweet treats and savory snacks.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2kg</li>
+                <li>Includes: 20 items</li>
+                <li>Secret: Artisan flavors</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$47.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="155" data-name="Sweet & Savory Hamper" data-price="47.00"
+                  data-weight="2kg" data-nutrition="Varies" data-secret="Artisan flavors">Add to cart</button></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 20 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="hamperimages/vine.jpg" alt="Premium Gourmet Hamper"><span
+                class="price-badge">$70.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Premium Gourmet Hamper</h5>
+              <p class="product-desc">High-end gourmet items, chocolates, wines, and snacks.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 2.5kg</li>
+                <li>Includes: 25 items</li>
+                <li>Secret: Curated for luxury gifting</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$70.00</span><button
+                  class="btn btn-sm btn-gold ms-auto add-to-cart"  data-id="156" data-name="Premium Gourmet Hamper" data-price="70.00"
+                  data-weight="2.5kg" data-nutrition="Varies" data-secret="Curated for luxury gifting">Add to
+                  cart</button></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+
+  <div id="stickyArrow" class="d-none">
+    <a href="#">
+      <img src="homepageimages/arrow.png" alt="" class="bg-gold img-fluid" style="width: 40px; height: 40px;">
+    </a>
+  </div>
+
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="jquery-3.7.1.js"></script>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>

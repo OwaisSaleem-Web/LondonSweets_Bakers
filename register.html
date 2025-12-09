@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register - London Bakers & Sweets</title>
+
+  <!-- Bootstrap 5 + Remixicon + jQuery -->
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo/logo.png" alt="logo" class="logo me-2">
+        <span class="brand-text">London Bakers & Sweets</span>
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <!-- Login/Register Links - Static Version -->
+          <li class="nav-item" id="nav-account">
+            <!-- This will be dynamically updated by JavaScript -->
+            <div class="d-flex align-items-center h-100">
+              <a class="nav-link py-0 px-2" href="login.html" style="white-space: nowrap;">
+                Login
+              </a>
+              <span class="text-light opacity-50 px-1" style="user-select: none;">/</span>
+              <a class="nav-link py-0 px-2" href="register.html" style="white-space: nowrap;">
+                Register
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Compact Register Card HTML -->
+  <div class="register-card-compact">
+    <div class="card-header-compact">
+      <div class="lock-container-compact">
+        <i class="ri-lock-2-line"></i>
+      </div>
+      <h3>Create Account</h3>
+      <p class="card-subtitle-compact">Join our bakery community</p>
+    </div>
+
+    <div class="card-body-compact">
+      <form id="registerForm">
+        <!-- Name Field -->
+        <div class="form-group-compact">
+          <div class="input-with-icon-compact">
+            <input class="form-control-compact" type="text" id="name" placeholder="Full Name" required>
+            <span class="input-icon-compact"><i class="ri-user-line"></i></span>
+          </div>
+          <p id="nameError" class="text-danger-compact">Please enter a valid name</p>
+        </div>
+
+        <!-- Email Field -->
+        <div class="form-group-compact">
+          <div class="input-with-icon-compact">
+            <input class="form-control-compact" type="email" id="email" placeholder="Email" required>
+            <span class="input-icon-compact"><i class="ri-mail-line"></i></span>
+          </div>
+          <p id="emailError" class="text-danger-compact">Please enter a valid email</p>
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group-compact">
+          <div class="input-with-icon-compact">
+            <input class="form-control-compact" type="password" id="password" placeholder="Password" required>
+            <span class="input-icon-compact"><i class="ri-key-line"></i></span>
+          </div>
+          <p id="passError" class="text-danger-compact">Password must be at least 8 characters</p>
+        </div>
+
+        <!-- Submit Button -->
+        <button class="btn-gold-compact" type="submit">
+          <i class="ri-user-add-line"></i>Register
+        </button>
+
+        <!-- Login Link -->
+        <div class="register-link-compact">
+          <p class="register-text-compact">
+            Already have an account?
+            <a href="login.html" class="login-link-compact">Login here</a>
+          </p>
+        </div>
+      </form>
+
+      <!-- Success Message -->
+      <p id="successMsg" class="text-success-compact d-none">
+        <i class="ri-check-line"></i>Registration Successful!
+      </p>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+  <script src="jquery-3.7.1.js"></script>
+
+<script src="jquery-3.7.1.js"></script>
+
+<script>
+$(document).ready(function () {
+    // Storage keys
+    const USERS_KEY = 'londonbakers_users_v1';
+    const CURRENT_USER_KEY = 'londonbakers_current_user_v1';
+    
+    // Error handling functions
+    function showError(inputSelector, msg) {
+        $(inputSelector).text(msg).show();
+    }
+    
+    function clearError(inputSelector) {
+        $(inputSelector).text('').hide();
+    }
+    
+    // Initialize - hide all error messages
+    $('#nameError').hide();
+    $('#emailError').hide();
+    $('#passError').hide();
+    $('#successMsg').hide();
+    
+    // Real-time validation for name
+    $('#name').on('input', function() {
+        let name = $(this).val().trim();
+        if (name.length === 0) {
+            clearError('#nameError');
+        } else if (!/^[A-Za-z ]{3,}$/.test(name)) {
+            showError('#nameError', 'Enter a valid name (letters only, min 3 characters).');
+        } else {
+            clearError('#nameError');
+        }
+    });
+    
+    // Real-time validation for email
+    $('#email').on('input', function() {
+        let email = $(this).val().trim();
+        if (email.length === 0) {
+            clearError('#emailError');
+        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showError('#emailError', 'Enter a valid email address.');
+        } else {
+            clearError('#emailError');
+        }
+    });
+    
+    // Real-time validation for password
+    $('#password').on('input', function() {
+        let password = $(this).val().trim();
+        if (password.length === 0) {
+            clearError('#passError');
+        } else if (password.length < 6) {
+            showError('#passError', 'Password must be at least 6 characters long.');
+        } else {
+            clearError('#passError');
+        }
+    });
+    
+    // Registration form submission
+    $("#registerForm").on("submit", function (e) {
+        e.preventDefault();
+        
+        let name = $("#name").val().trim();
+        let email = $("#email").val().trim();
+        let password = $("#password").val().trim();
+        let valid = true;
+        
+        // Clear previous errors
+        clearError('#nameError');
+        clearError('#emailError');
+        clearError('#passError');
+        $('#successMsg').hide();
+        
+        // Name validation
+        if (name.length < 3) {
+            showError("#nameError", "Name must be at least 3 characters.");
+            $("#name").focus();
+            valid = false;
+        } else if (!/^[A-Za-z ]+$/.test(name)) {
+            showError("#nameError", "Name can only contain letters and spaces.");
+            $("#name").focus();
+            valid = false;
+        }
+        
+        // Email validation
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showError("#emailError", "Please enter a valid email address.");
+            if (valid) {
+                $("#email").focus();
+                valid = false;
+            }
+        }
+        
+        // Password validation
+        if (password.length < 6) {
+            showError("#passError", "Password must be at least 6 characters long.");
+            if (valid) {
+                $("#password").focus();
+                valid = false;
+            }
+        }
+        
+        if (!valid) {
+            return;
+        }
+        
+        // Check if email already exists
+        let users = [];
+        try {
+            users = JSON.parse(localStorage.getItem(USERS_KEY)) || [];
+        } catch (e) {
+            users = [];
+        }
+        
+        const existingUser = users.find(user => user.email === email);
+        if (existingUser) {
+            showError("#emailError", "This email is already registered.");
+            $("#email").focus();
+            return;
+        }
+        
+        // Create new user object
+        const newUser = {
+            id: Date.now(),
+            name: name,
+            email: email,
+            password: password,
+            createdAt: new Date().toISOString()
+        };
+        
+        // Save user to localStorage
+        users.push(newUser);
+        localStorage.setItem(USERS_KEY, JSON.stringify(users));
+        
+        // Store user without password for security
+        const userWithoutPassword = { ...newUser };
+        delete userWithoutPassword.password;
+        localStorage.setItem(CURRENT_USER_KEY, JSON.stringify(userWithoutPassword));
+        
+        // Show success message
+        $('#successMsg').show();
+        
+        // Disable form and show loading state
+        $('#registerForm :input').prop('disabled', true);
+        $('.btn-gold-compact').html('<i class="ri-loader-4-line"></i> Processing...');
+        
+        // Redirect to home page after 2 seconds
+        setTimeout(() => {
+            window.location.href = "index.html";
+        }, 2000);
+    });
+    
+    // Fix for form submission on Enter key
+    $('#registerForm input').on('keypress', function(e) {
+        if (e.which === 13) {
+            e.preventDefault();
+            $('#registerForm').submit();
+        }
+    });
+});
+</script>
+
+
+
+</body>
+
+</html>

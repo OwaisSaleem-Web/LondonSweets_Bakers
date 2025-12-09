@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | London Bakers & Sweets</title>
+    <style>
+      /* ==========================
+   HERO SECTION
+========================== */
+.about-hero {
+    height: 75vh;
+    background-image: url("/images/hero\ section.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: 85px;
+}
+
+.about-hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.2);
+    transition: transform 5s ease;
+    z-index: -1;
+}
+
+.about-hero:hover::before {
+    transform: scale(1.3);
+}
+
+.about-text {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    opacity: 0;
+    animation: softFadeUp 1.2s ease forwards;
+}
+
+@keyframes softFadeUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Heading */
+.about-text h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+/* Soft underline */
+.about-text h1::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    bottom: -5px;
+    left: 0;
+    background: #ffd700;
+    transition: width 0.4s ease;
+}
+
+/* Soft glow on hover */
+.about-text h1:hover {
+    
+    color: #d4af37; /* Golden color */
+
+
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.5),
+                 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.about-text h1:hover::after {
+    width: 100%;
+}
+
+/* Paragraph */
+.about-text p {
+    font-size: 1.4rem;
+    opacity: 0.9;
+    letter-spacing: 0.5px;
+    max-width: 700px;
+    margin: 0 auto;
+    transition: 0.4s ease;
+}
+
+.about-text p:hover {
+    color: #ffe08a;
+    text-shadow: 0 0 5px rgba(255, 224, 138, 0.4),
+                 0 0 10px rgba(255, 224, 138, 0.3);
+}
+
+
+/* ==========================
+   WHO WE ARE SECTION
+========================== */
+.gold-line {
+  width: 70px;
+  height: 4px;
+  background: var(--gold);
+  border-radius: 2px;
+  margin-bottom: 15px;
+  transition: width 0.4s ease;
+}
+
+.section-title {
+  color: var(--gold);
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  transition: font-weight 0.3s ease, text-shadow 0.3s ease;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  bottom: -5px;
+  left: 0;
+  background: var(--gold);
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.section-title:hover {
+  font-weight: 800;
+  text-shadow: 0 0 6px rgba(255,255,255,0.2);
+}
+
+.section-title:hover::after {
+  width: 60%;
+}
+
+.lead-text {
+  font-size: 1.07rem;
+  line-height: 1.7;
+  color: #f8f6ef;
+  margin-bottom: 12px;
+}
+
+.luxury-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+.luxury-list li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.luxury-list i {
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+
+.about-img {
+  border-radius: 18px;
+  transition: 0.45s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* ==========================
+   WHY US SECTION
+========================== */
+.why-us {
+    background: rgba(0, 0, 0, 0.65);
+    padding: 70px 0;
+}
+
+.feature-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    padding: 30px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    color: var(--light);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.icon-circle {
+    width: 75px;
+    height: 75px;
+    background: rgba(212, 160, 72, 0.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    font-size: 2rem;
+    color: black;
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card h4 {
+    color: var(--gold);
+    margin-bottom: 12px;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.feature-card h4::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    bottom: -5px;
+    left: 0;
+    background: var(--gold);
+    transition: width 0.4s ease;
+}
+
+.feature-card:hover h4::after {
+    width: 100%;
+}
+
+.feature-card p {
+    opacity: 0.9;
+    flex-grow: 1;
+    transition: color 0.4s ease, text-shadow 0.4s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.feature-card:hover .icon-circle {
+    transform: scale(1.12);
+    background: var(--gold);
+    color: black;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.feature-card:hover h4 {
+    color: #ffd700;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.5),
+                 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.feature-card:hover p {
+    color: #ffe08a;
+    text-shadow: 0 0 5px rgba(255, 224, 138, 0.4),
+                 0 0 10px rgba(255, 224, 138, 0.3);
+}
+/* ========WHO WE ARE ANIMATION===== */
+
+/* Slide-left animation for image */
+.slide-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideLeft 1s ease forwards;
+}
+
+@keyframes slideLeft {
+    0% { opacity: 0; transform: translateX(-50px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Slide-right animation for text */
+.slide-right {
+    opacity: 0;
+    transform: translateX(50px);
+    animation: slideRight 1s ease forwards;
+}
+
+@keyframes slideRight {
+    0% { opacity: 0; transform: translateX(50px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+    </style>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo/logo.png" alt="logo" class="logo me-2">
+        <span class="brand-text">London Bakers & Sweets</span>
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+              <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+              <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+              <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+              <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <li class="nav-item" id="nav-account">
+            <a class="nav-link" href="login.html"></a>
+          </li>
+          <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+              <i class="ri-shopping-cart-2-line"></i>
+              <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================
+       HERO SECTION (Added Now)
+  ============================ -->
+  <section class="about-hero">
+      <div class="overlay"></div>
+      <div class="about-text">
+          <h1>About London Bakers</h1>
+          <p>Where taste meets elegance crafted with passion, perfected with love.</p>
+      </div>
+  </section>
+
+
+  <!-- WHO WE ARE SECTION -->
+  <section class="about-section container py-5">
+    <div class="row align-items-center">
+
+        <div class="col-md-6 mb-4 slide-left">
+            <img src="/images/who we are.jpg"
+                 class="img-fluid rounded shadow-lg about-img" alt="Bakery">
+        </div>
+
+        <div class="col-md-6 slide-right">
+
+            <h2 class="section-title">Who We Are</h2>
+
+            <p class="lead-text">
+                At London Bakers & Sweets, we bring European luxury baking to life. Every pastry,
+                dessert, and handcrafted sweet is prepared using traditional artisan techniques and
+                world-class ingredients.
+            </p>
+
+            <p class="lead-text">
+                From slow-fermented dough to hand-decorated cakes, our creations reflect elegance,
+                warmth, and a passion for perfection.
+            </p>
+
+            <ul class="luxury-list">
+                <li><i class="ri-check-line"></i> Premium imported ingredients</li>
+                <li><i class="ri-check-line"></i> Authentic European baking methods</li>
+                <li><i class="ri-check-line"></i> Freshly baked, every single day</li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+  <!-- WHY PEOPLE LOVE US -->
+  <section class="why-us py-5">
+      <div class="container text-center">
+          <h2 class="section-title fade-in-up">Why People Love Us</h2>
+
+          <div class="row mt-4">
+
+              <div class="col-md-4 mb-4">
+                  <div class="card feature-card zoom-card">
+                      <div class="icon-circle"><i class="ri-cake-3-line"></i></div>
+                      <h4>European Taste</h4>
+                      <p>Classic flavors crafted with authentic recipes and imported ingredients.</p>
+                  </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                  <div class="card feature-card zoom-card">
+                      <div class="icon-circle"><i class="ri-star-smile-line"></i></div>
+                      <h4>Fresh Daily</h4>
+                      <p>Every item is baked fresh each morning for unmatched aroma and softness.</p>
+                  </div>
+              </div>
+
+              <div class="col-md-4 mb-4">
+                  <div class="card feature-card zoom-card">
+                      <div class="icon-circle"><i class="ri-shield-check-line"></i></div>
+                      <h4>Premium Quality</h4>
+                      <p>International-standard hygiene, packaging, and quality control.</p>
+                  </div>
+              </div>
+
+          </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+
+
+  <!-- scripts -->
+  <script src="jquery-3.7.1.js"></script>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sweets — London Bakers & Sweets</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo/logo.png" alt="logo" class="logo me-2">
+        <span class="brand-text">London Bakers & Sweets</span>
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+              <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+              <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+              <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+              <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <li class="nav-item" id="nav-account">
+            <a class="nav-link" href="login.html"></a>
+          </li>
+          <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+              <i class="ri-shopping-cart-2-line"></i>
+              <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="margin-top: 85px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="homepageimages/chocolate.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/cake.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/bakery.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <!-- product bar -->
+<div id="stickyChocolates" class="sticky-chocolates">
+  <div class="container py-2">
+    <div class="row g-0 text-center"> <!-- g-0: removes column gap -->
+
+      <a href="#sweets" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name" i>Sweets</p></div>
+      </a>
+
+      <a href="#Halwa" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name">Halwa</p></div>
+      </a>
+
+      <a href="#Ladoo" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name">Ladoo</p></div>
+      </a>
+
+      <a href="#Rasgulla" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name">Rasgulla</p></div>
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+  <main class="py-5" id="sweets">
+    <div class="container">
+      <div class="hero text-center">
+        <div class="container">
+          <h1 class="display-4">Welcome to London Bakers & Sweets</h1>
+          <p class="lead">Indulge in the finest handcrafted bakery and sweet delights.</p>
+        </div>
+      </div>
+      <h2 class="section-title" id="firstCard">Sweet</h2>
+
+      <!-- Default effect -->
+      <div  class="product-banner">
+        <img src="sweetimages/sweets-banner.jpg" alt="Banner image">
+        <div class="banner-overlay"></div>
+        <div class="golden-shine"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/chocolatetruffle.jpg" alt="Chocolate Truffle"><span
+                class="price-badge">$3.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Truffle</h5>
+              <p class="product-desc">Rich chocolate ganache dusted with cocoa powder.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Nutrition: 250 kcal</li>
+                <li>Secret: Single-origin chocolate</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$3.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Chocolate Truffle" data-price="3.50"
+                  data-weight="50g" data-nutrition="250 kcal" data-secret="Single-origin chocolate"
+                  data-img="sweetimages/chocolatetruffle.jpg" data-id="157">Add to cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Fudge.jpg" alt="Fudge"><span
+                class="price-badge">$3.20</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Fudge</h5>
+              <p class="product-desc">Rich, creamy chocolate fudge in every bite.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 70g</li>
+                <li>Nutrition: 260 kcal</li>
+                <li>Secret: Madagascar vanilla beans</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$3.20</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Chocolate Fudge" data-price="3.20"
+                  data-weight="70g" data-nutrition="260 kcal" data-secret="Madagascar vanilla beans"
+                  data-img="sweetimages/Fudge.jpg" data-id="158">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/sweets.jpg" alt="Turkish Delight"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Turkish Delight</h5>
+              <p class="product-desc">Soft, chewy Turkish Delight with a delicate sweet flavor.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 300 kcal</li>
+                <li>Secret: Buttermilk and cocoa blend</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Turkish Delight" data-price="4.50"
+                  data-weight="80g" data-nutrition="300 kcal" data-secret="Buttermilk and cocoa blend"
+                  data-img="sweetimages/sweets.jpg" data-id="159">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Marzipan Sweets.jpg" alt="Marzipan Sweets"><span
+                class="price-badge">$2.80</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Marzipan Sweets</h5>
+              <p class="product-desc">Nutty marzipan sweets with a smooth almond flavor.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 25g</li>
+                <li>Nutrition: 120 kcal</li>
+                <li>Secret: Almond flour perfection</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$2.80</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Marzipan Sweets" data-price="2.80"
+                  data-weight="25g" data-nutrition="120 kcal" data-secret="Almond flour perfection"
+                  data-img="sweetimages/Marzipan Sweets.jpg" data-id="160">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Nougat.jpg" alt="Nougat"><span
+                class="price-badge">$4.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Nougat</h5>
+              <p class="product-desc">Light, chewy nougat packed with sweet, nutty goodness.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 90g</li>
+                <li>Nutrition: 310 kcal</li>
+                <li>Secret: Lemon curd swirl</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Nougat" data-price="4.00"
+                  data-weight="90g" data-nutrition="310 kcal" data-secret="Lemon curd swirl"
+                  data-img="sweetimages/Nougat.jpg" data-id="161">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Caramel Shortbread.jpg" alt="Caramel Shortbread"><span
+                class="price-badge">$3.80</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Caramel Shortbread</h5>
+              <p class="product-desc">Buttery shortbread layered with rich, smooth caramel.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 100g</li>
+                <li>Nutrition: 280 kcal</li>
+                <li>Secret: Homemade caramel</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$3.80</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Caramel Shortbread" data-price="3.80"
+                  data-weight="100g" data-nutrition="280 kcal" data-secret="Homemade caramel"
+                  data-img="sweetimages/Caramel Shortbread.jpg" data-id="162">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Scottish Tablet.jpg" alt="Scottish Tablet"><span
+                class="price-badge">$4.20</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Scottish Tablet</h5>
+              <p class="product-desc">Crumbly, buttery-sweet Scottish tablet.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 75g</li>
+                <li>Nutrition: 320 kcal</li>
+                <li>Secret: Belgian chocolate ganache</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.20</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Scottish Tablet" data-price="4.20"
+                  data-weight="75g" data-nutrition="320 kcal" data-secret="Belgian chocolate ganache"
+                  data-img="sweetimages/Scottish Tablet.jpg" data-id="163">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Maple Fudge.jpg" alt="Maple Fudge"><span
+                class="price-badge">$3.90</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Maple Fudge</h5>
+              <p class="product-desc">Smooth, buttery maple fudge with a rich sweet flavor.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Nutrition: 300 kcal</li>
+                <li>Secret: Espresso enhancement</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$3.90</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Maple Fudge" data-price="3.90"
+                  data-weight="60g" data-nutrition="300 kcal" data-secret="Espresso enhancement"
+                  data-img="sweetimages/Maple Fudge.jpg" data-id="164">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title" id="firstCard">Halwa</h2>
+
+        <!-- Default effect -->
+        <div id="Halwa" class="product-banner">
+          <img src="sweetimages/halwa-banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+
+        <!-- 9 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Mix Dry Fruit Halwa.jpg" alt="Mix Dry Fruit Halwa"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Mix Dry Fruit Halwa</h5>
+              <p class="product-desc">Rich halwa loaded with assorted dry fruits.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 70g</li>
+                <li>Nutrition: 290 kcal</li>
+                <li>Secret: Almond crust</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Mix Dry Fruit Halwa" data-price="4.50"
+                  data-weight="70g" data-nutrition="290 kcal" data-secret="Almond crust"
+                  data-img="sweetimages/Mix Dry Fruit Halwa.jpg" data-id="165">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Pista Halwa.jpg" alt="Pista Halwa"><span
+                class="price-badge">$4.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Pista Halwa</h5>
+              <p class="product-desc">Rich halwa made with premium pistachios.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 90g</li>
+                <li>Nutrition: 270 kcal</li>
+                <li>Secret: Vanilla infusion</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Pista Halwa" data-price="4.00"
+                  data-weight="90g" data-nutrition="270 kcal" data-secret="Vanilla infusion"
+                  data-img="sweetimages/Pista Halwa.jpg" data-id="166">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Badam Halwa .jgp.webp" alt="Badam Halwa "><span
+                class="price-badge">$4.20</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Badam Halwa </h5>
+              <p class="product-desc">Nutty and flavorful halwa made with almonds.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 75g</li>
+                <li>Nutrition: 290 kcal</li>
+                <li>Secret: Vanilla bean custard</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.20</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Badam Halwa" data-price="4.20"
+                  data-weight="75g" data-nutrition="290 kcal" data-secret="Vanilla bean custard"
+                  data-img="sweetimages/Badam Halwa .jgp.webp" data-id="167">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Akhrot Halwa.jpg" alt="Akhrot Halwa"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Akhrot Halwa</h5>
+              <p class="product-desc">Delicious halwa packed with crunchy walnuts.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 320 kcal</li>
+                <li>Secret: Dark chocolate ganache</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Akhrot Halwa"
+                  data-price="4.50" data-weight="80g" data-nutrition="320 kcal" data-secret="Dark chocolate ganache"
+                  data-img="sweetimages/Akhrot Halwa.jpg" data-id="168">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Sohan Halwa.jpg" alt="Sohan Halwa"><span
+                class="price-badge">$2.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Sohan Halwa</h5>
+              <p class="product-desc">Traditional sweet halwa with a rich, nutty flavor.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 40g</li>
+                <li>Nutrition: 150 kcal</li>
+                <li>Secret: Vanilla essence</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$2.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Sohan Halwa" data-price="2.50"
+                  data-weight="40g" data-nutrition="150 kcal" data-secret="Vanilla essence"
+                  data-img="sweetimages/Sohan Halwa.jpg" data-id="169">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Kaju Halwa.jpg" alt="Kaju Halwa"><span
+                class="price-badge">$3.80</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Kaju Halwa</h5>
+              <p class="product-desc">Rich and indulgent halwa made with premium cashews.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Nutrition: 270 kcal</li>
+                <li>Secret: Cream cheese swirl</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$3.80</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Kaju Halwa" data-price="3.80"
+                  data-weight="60g" data-nutrition="270 kcal" data-secret="Cream cheese swirl"
+                  data-img="sweetimages/Kaju Halwa.jpg" data-id="170">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Besan Halwa.jpg" alt="Besan Halwa"><span
+                class="price-badge">$2.90</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Besan Halwa</h5>
+              <p class="product-desc">Classic sweet halwa made from roasted gram flour.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 25g</li>
+                <li>Nutrition: 130 kcal</li>
+                <li>Secret: Sea salt caramel</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$2.90</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Besan Halwa" data-price="2.90"
+                  data-weight="25g" data-nutrition="130 kcal" data-secret="Sea salt caramel"
+                  data-img="sweetimages/Besan Halwa.jpg" data-id="171">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Kesari Halwa.jgp.avif" alt="Kesari Halwa"><span
+                class="price-badge">$3.10</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Kesari Halwa</h5>
+              <p class="product-desc">Fragrant and rich halwa infused with saffron.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 35g</li>
+                <li>Nutrition: 160 kcal</li>
+                <li>Secret: Toasted coconut</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$3.10</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Kesari Halwa" data-price="3.10"
+                  data-weight="35g" data-nutrition="160 kcal" data-secret="Toasted coconut"
+                  data-img="sweetimages/Kesari Halwa.jgp.avif" data-id="125">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title" id="firstCard">Ladoo</h2>
+
+        <!-- Default effect -->
+        <div id="Ladoo" class="product-banner">
+          <img src="sweetimages/Ladoo banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+        <!-- 17 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Besan Ladoo.jpg" alt="Besan Ladoo"><span
+                class="price-badge">$4.20</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Besan Ladoo</h5>
+              <p class="product-desc">Sweet, nutty ladoos made from roasted gram flour.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 300 kcal</li>
+                <li>Secret: Premium matcha powder</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.20</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Besan Ladoo" data-price="4.20"
+                  data-weight="80g" data-nutrition="300 kcal" data-secret="Premium matcha powder"
+                  data-img="sweetimages/Besan Ladoo.jpg" data-id="172">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Motichoor Ladoo.jpg" alt="Motichoor Ladoo"><span
+                class="price-badge">$2.80</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Motichoor Ladoo</h5>
+              <p class="product-desc">Soft, melt-in-the-mouth sweet ladoos made pearls.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Nutrition: 220 kcal</li>
+                <li>Secret: Brown sugar blend</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$2.80</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Motichoor Ladoo"
+                  data-price="2.80" data-weight="50g" data-nutrition="220 kcal" data-secret="Brown sugar blend"
+                  data-img="sweetimages/Motichoor Ladoo.jpg" data-id="173">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Coconut Ladoo.jpg" alt="Coconut Ladoo"><span
+                class="price-badge">$4.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Coconut Ladoo</h5>
+              <p class="product-desc">Sweet and chewy ladoos made with fresh coconut.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 90g</li>
+                <li>Nutrition: 350 kcal</li>
+                <li>Secret: Toasted almond topping</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Coconut Ladoo" data-price="4.00"
+                  data-weight="90g" data-nutrition="350 kcal" data-secret="Toasted almond topping"
+                  data-img="sweetimages/Coconut Ladoo.jpg" data-id="174">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Boondi Ladoo.jpg" alt="Boondi Ladoo"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Boondi Ladoo</h5>
+              <p class="product-desc">Deliciously sweet ladoos golden boondi pearls.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 310 kcal</li>
+                <li>Secret: Roasted pistachios</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Boondi Ladoo" data-price="4.50"
+                  data-weight="80g" data-nutrition="310 kcal" data-secret="Roasted pistachios"
+                  data-img="sweetimages/Boondi Ladoo.jpg" data-id="175">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <h2 class="section-title" id="firstCard">Rasgulla</h2>
+
+        <!-- Default effect -->
+        <div id="Rasgulla" class="product-banner">
+          <img src="sweetimages/Rasgulla banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+        <!-- 21 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Classic Rasgulla.jpg" alt="Classic Rasgulla "><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Classic Rasgulla </h5>
+              <p class="product-desc">Soft, spongy, and syrupy traditional rasgullas.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 310 kcal</li>
+                <li>Secret: Roasted pistachios</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Classic Rasgulla " data-price="4.50"
+                  data-weight="80g" data-nutrition="310 kcal" data-secret="Roasted pistachios"
+                  data-img="sweetimages/Classic Rasgulla.jpg" data-id="176">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 22 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Rasmalai.jpg" alt="Rasmalai"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Rasmalai</h5>
+              <p class="product-desc">Soft cheese dumplings soaked in creamy, sweet milk.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 310 kcal</li>
+                <li>Secret: Roasted pistachios</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$6.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Rasmalai" data-price="6.50"
+                  data-weight="80g" data-nutrition="310 kcal" data-secret="Roasted pistachios"
+                  data-img="sweetimages/Rasmalai.jpg" data-id="177">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 23 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Kesar Rasgulla.jpg" alt="Kesar Rasgulla"><span
+                class="price-badge">$7.40</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Kesar Rasgulla</h5>
+              <p class="product-desc">Soft, spongy rasgullas flavored with aromatic saffron</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 310 kcal</li>
+                <li>Secret: Roasted pistachios</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Kesar Rasgulla" data-price="7.40"
+                  data-weight="80g" data-nutrition="310 kcal" data-secret="Roasted pistachios"
+                  data-img="sweetimages/Kesar Rasgulla.jpg" data-id="178">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="sweetimages/Chocolate Rasgulla.jpg" alt="Chocolate Rasgulla"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Rasgulla</h5>
+              <p class="product-desc">Soft rasgullas with a rich chocolate twist.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 80g</li>
+                <li>Nutrition: 310 kcal</li>
+                <li>Secret: Roasted pistachios</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Chocolate Rasgulla" data-price="4.50"
+                  data-weight="80g" data-nutrition="310 kcal" data-secret="Roasted pistachios"
+                  data-img="sweetimages/Chocolate Rasgulla.jpg" data-id="179">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+  <div id="stickyArrow" class="d-none">
+    <a href="#">
+      <img src="homepageimages/arrow.png" alt="" class="bg-gold img-fluid" style="width: 40px; height: 40px;">
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <footer class="py-4 text-center">
+      <div class="container text-white">© 2025 London Bakers & Sweets — All Rights Reserved</div>
+    </footer>
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+
+
+    </script>
+</body>
+
+</html>

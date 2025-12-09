@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register - London Bakers & Sweets</title>
+
+  <!-- Bootstrap 5 + Remixicon + jQuery -->
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="logo/logo.png" alt="logo" class="logo me-2">
+        <span class="brand-text">London Bakers & Sweets</span>
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <!-- Login/Register Links - Static Version -->
+          <li class="nav-item" id="nav-account">
+            <!-- This will be dynamically updated by JavaScript -->
+            <div class="d-flex align-items-center h-100">
+              <a class="nav-link py-0 px-2" href="login.html" style="white-space: nowrap;">
+                Login
+              </a>
+              <span class="text-light opacity-50 px-1" style="user-select: none;">/</span>
+              <a class="nav-link py-0 px-2" href="register.html" style="white-space: nowrap;">
+                Register
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Sirf Login Card HTML -->
+  <div class="login-card-mini">
+    <div class="login-header-mini">
+      <div class="login-icon-mini">
+        <i class="ri-login-circle-line"></i>
+      </div>
+      <h3>Welcome Back</h3>
+      <p class="login-subtitle-mini">Sign in to your account</p>
+    </div>
+
+    <div class="login-body-mini">
+      <form id="loginForm">
+        <!-- Email Field -->
+        <div class="form-group-mini">
+          <div class="input-wrapper-mini">
+            <input class="form-control-mini" type="email" id="loginEmail" placeholder="Email" required>
+            <span class="input-icon-mini"><i class="ri-mail-line"></i></span>
+          </div>
+          <p id="loginEmailError" class="error-message-mini">Please enter a valid email</p>
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group-mini">
+          <div class="input-wrapper-mini">
+            <input class="form-control-mini" type="password" id="loginPassword" placeholder="Password" required>
+            <span class="input-icon-mini"><i class="ri-lock-line"></i></span>
+          </div>
+          <div class="forgot-link-mini">
+            <a href="#">
+              <i class="ri-question-line me-1"></i>Forgot Password?
+            </a>
+          </div>
+          <p id="loginPassError" class="error-message-mini">Password must be at least 6 characters</p>
+        </div>
+
+        <!-- Login Button -->
+        <button class="btn-login-mini" type="submit">
+          <i class="ri-login-box-line me-1"></i>Sign In
+        </button>
+
+        <!-- Remember Me Checkbox -->
+        <div class="remember-check-mini">
+          <input type="checkbox" id="rememberCheck">
+          <label class="remember-label-mini" for="rememberCheck">
+            Remember me
+          </label>
+        </div>
+
+        <!-- Registration Link -->
+        <div class="register-link-mini">
+          <p class="register-text-mini">
+            New user?
+            <a href="register.html">Register here</a>
+          </p>
+        </div>
+      </form>
+
+      <!-- Error Message -->
+      <div id="loginError" class="alert-mini alert-error-mini d-none">
+        <i class="ri-error-warning-fill alert-icon-mini"></i>
+        <div class="alert-content-mini">
+          <strong>Invalid Login</strong>
+          <small>Check email & password</small>
+        </div>
+      </div>
+
+      <!-- Success Login Message -->
+      <div id="loginSuccess" class="alert-mini alert-success-mini d-none">
+        <i class="ri-checkbox-circle-fill alert-icon-mini"></i>
+        <div class="alert-content-mini">
+          <strong>Success!</strong>
+          <small>Redirecting...</small>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="jquery-3.7.1.js"></script>
+
+  <script>
+    $(document).ready(function () {
+
+      // Clear error helper
+      function showError(inputSelector, msg) {
+        $(inputSelector).text(msg).removeClass("d-none");
+      }
+
+      function clearError(inputSelector) {
+        $(inputSelector).text("").addClass("d-none");
+      }
+
+      // ====================== REGISTER ======================
+      if ($("#registerForm").length) {
+
+        $("#registerForm").on("submit", function (e) {
+          e.preventDefault();
+
+          let name = $("#name").val().trim();
+          let email = $("#email").val().trim();
+          let password = $("#password").val().trim();
+
+          let valid = true;
+
+          // Clear all errors first
+          clearError("#nameError");
+          clearError("#emailError");
+          clearError("#passError");
+
+          // Name validation
+          if (!/^[A-Za-z ]{3,}$/.test(name)) {
+            showError("#nameError", "Enter a valid name (letters only, min 3 characters).");
+            valid = false;
+          }
+
+          // Email validation
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showError("#emailError", "Enter a valid email address.");
+            valid = false;
+          }
+
+          // Password validation (min 4 characters)
+          if (password.length < 4) {
+            showError("#passError", "Password must be at least 4 characters long.");
+            valid = false;
+          }
+
+          if (!valid) return;
+
+          // Check existing user
+          let users = JSON.parse(localStorage.getItem("londonbakers_users_v1")) || [];
+
+          if (users.some(u => u.email === email)) {
+            showError("#emailError", "This email is already registered.");
+            return;
+          }
+
+          // Save user
+          const user = { name, email, password };
+          users.push(user);
+
+          localStorage.setItem("londonbakers_users_v1", JSON.stringify(users));
+          localStorage.setItem("londonbakers_current_user_v1", JSON.stringify(user));
+
+          $("#successMsg").removeClass("d-none");
+
+          setTimeout(() => {
+            window.location.href = "index.html";
+          }, 700);
+        });
+      }
+
+      // ======================== LOGIN =======================
+      if ($("#loginForm").length) {
+
+        $("#loginForm").on("submit", function (e) {
+          e.preventDefault();
+
+          let email = $("#loginEmail").val().trim();
+          let password = $("#loginPassword").val().trim();
+
+          // Clear errors
+          clearError("#loginEmailError");
+          clearError("#loginPassError");
+          clearError("#loginError");
+
+          let valid = true;
+
+          // Email validation
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showError("#loginEmailError", "Invalid email format.");
+            valid = false;
+          }
+
+          // Password validation (min 4 characters)
+          if (password.length < 4) {
+            showError("#loginPassError", "Password must be at least 4 characters long.");
+            valid = false;
+          }
+
+          if (!valid) return;
+
+          // Check user
+          let users = JSON.parse(localStorage.getItem("londonbakers_users_v1")) || [];
+          let user = users.find(u => u.email === email && u.password === password);
+
+          if (user) {
+            localStorage.setItem("londonbakers_current_user_v1", JSON.stringify(user));
+            window.location.href = "index.html";
+          } else {
+            showError("#loginError", "Incorrect email or password.");
+          }
+        });
+      }
+
+    });
+  </script>
+
+
+
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

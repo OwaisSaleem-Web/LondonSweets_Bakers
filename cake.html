@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cakes — London Bakers & Sweets</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="logo/logo.png" alt="logo" class="logo me-2">
+      <span class="brand-text">London Bakers & Sweets</span>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+            <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+            <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+            <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+            <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item" id="nav-account">
+          <a class="nav-link" href="login.html"></a>
+        </li>
+        <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+            <i class="ri-shopping-cart-2-line"></i>
+            <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- carousel -->
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="margin-top: 85px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="homepageimages/chocolate.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/cake.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/bakery.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  
+  <!-- product bar -->
+<div id="stickyChocolates" class="sticky-chocolates">
+  <div class="container py-2">
+    <div class="row g-0 text-center"> <!-- g-0: removes column gap -->
+
+      <a href="#Cakes" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name" i>Cakes</p></div>
+      </a>
+
+      <a href="#Cup Cakes" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name">CupCakes</p></div>
+      </a>
+
+      <a href="#Brownie" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name">Brownie</p></div>
+      </a>
+
+      <a href="#Tea-Cake" class="text-decoration-none col-6 col-md-3">
+        <div class="choco-box"><p class="choco-name"> Tea Cake</p></div>
+      </a>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  <!-- Main Cakes Section -->
+  <main class="py-5" id="cakes">
+
+    <div class="container">
+      <div class="hero text-center">
+        <div class="container">
+          <h1 class="display-4">Delicious Cakes Collection</h1>
+          <p class="lead">Explore our hand-crafted cakes for every occasion.</p>
+        </div>
+      </div>
+
+       <!-- banner -->
+
+      <h2 class="section-title" id="firstCard">Our Cakes</h2>
+
+        <!-- Default effect -->
+        <div id="Cakes" class="product-banner">
+          <img src="cakesimages/cake banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+      <div class="row g-4">
+
+        <!-- Item 1 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/chocolatefudgecake.jpg" alt="Chocolate Fudge Cake">
+              <span class="price-badge">$35.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Fudge Cake</h5>
+              <p class="product-desc">Rich chocolate cake with fudgy layers and ganache.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$35.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Chocolate Fudge Cake"
+                  data-price="35.00" data-weight="1.5kg" data-nutrition="Varies" data-secret="Rich chocolate layers"
+                  data-id="180" data-img="cakesimages/chocolatefudgecake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/VANILLACAKE.jpg" alt="Classic Vanilla Cake">
+              <span class="price-badge">$30.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Classic Vanilla Cake</h5>
+              <p class="product-desc">Soft and fluffy vanilla cake topped with buttercream.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.3kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$30.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Classic Vanilla Cake"
+                  data-price="30.00" data-weight="1.3kg" data-nutrition="Varies" data-secret="Light and fluffy"
+                  data-id="181" data-img="cakesimages/VANILLACAKE.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/redvelvet.jpg" alt="Red Velvet Cake">
+              <span class="price-badge">$40.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Red Velvet Cake</h5>
+              <p class="product-desc">Classic red velvet with cream cheese frosting.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$40.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Red Velvet Cake" data-price="40.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Cream cheese frosting" data-id="182"
+                  data-img="cakesimages/redvelvet.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/lemondrzzle.jpg" alt="Lemon Drizzle Cake">
+              <span class="price-badge">$32.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Lemon Drizzle Cake</h5>
+              <p class="product-desc">Zesty lemon cake topped with sweet glaze.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.2kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$32.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Lemon Drizzle Cake"
+                  data-price="32.00" data-weight="1.2kg" data-nutrition="Varies" data-secret="Zesty lemon glaze"
+                  data-id="183" data-img="cakesimages/lemondrizzle.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/coffeewalnut.jpg" alt="Coffee Walnut Cake">
+              <span class="price-badge">$38.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Coffee Walnut Cake</h5>
+              <p class="product-desc">Moist coffee cake with crunchy walnuts and frosting.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.6kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$38.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Coffee Walnut Cake"
+                  data-price="38.00" data-weight="1.6kg" data-nutrition="Varies" data-secret="Crunchy walnuts"
+                  data-id="184" data-img="cakesimages/coffeewalnut.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/blackforest.jpg" alt="Black Forest Cake">
+              <span class="price-badge">$45.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Black Forest Cake</h5>
+              <p class="product-desc">Classic chocolate and cherry layered cake.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.8kg</li>
+                <li>Serves: 12</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$45.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Black Forest Cake" data-price="45.00"
+                  data-weight="1.8kg" data-nutrition="Varies" data-secret="Chocolate & cherries" data-id="185"
+                  data-img="cakesimages/blackforest.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/carrotcake.jpg" alt="Carrot Cake">
+              <span class="price-badge">$33.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Carrot Cake</h5>
+              <p class="product-desc">Moist carrot cake with cream cheese frosting.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.4kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$33.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Carrot Cake" data-price="33.00"
+                  data-weight="1.4kg" data-nutrition="Varies" data-secret="Cream cheese frosting" data-id="186"
+                  data-img="cakesimages/carrotcake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/mangocake.jpg" alt="Mango Mousse Cake">
+              <span class="price-badge">$40.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Mango Mousse Cake</h5>
+              <p class="product-desc">Fresh mango mousse layered cake, light and fruity.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$40.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Mango Mousse Cake" data-price="40.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Fresh mango mousse" data-id="187"
+                  data-img="cakesimages/mangocake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="section-title" id="firstCard">CupCakes</h2>
+
+        <!-- Default effect -->
+        <div id="Cup Cakes" class="product-banner">
+          <img src="cakesimages/cupcake banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Classic Vanilla cupcake.jpg" alt="Classic Vanilla Cupcake">
+              <span class="price-badge">$42.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Classic Vanilla Cupcake</h5>
+              <p class="product-desc">Fresh Vanilla Cupcake.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.6kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$42.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Classic Vanilla Cupcake"
+                  data-price="42.00" data-weight="1.6kg" data-nutrition="Varies"
+                  data-secret="Whipped cream & strawberries" data-id="188" data-img="cakesimages/Classic Vanilla cupcake.jpg">Add
+                  to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Decadent Chocolate Cupcake.jpg" alt="Decadent Chocolate Cupcake">
+              <span class="price-badge">$38.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Cupcake</h5>
+              <p class="product-desc">Baked Chocolate Cupcakes.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$38.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Chocolate Cupcake"
+                  data-price="38.00" data-weight="1.5kg" data-nutrition="Varies" data-secret="Golden baked"
+                  data-id="189" data-img="cakesimages/Decadent Chocolate Cupcake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Items 11-20 -->
+        <!-- For brevity, these follow the same structure -->
+        <!-- Item 11 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Red Velvet  Cupcake.jpg" alt="Red Velvet  Cupcake">
+              <span class="price-badge">$43.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Red Velvet  Cupcake</h5>
+              <p class="product-desc">Cheese Frosted Red Velvet.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$43.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Red Velvet  Cupcake"
+                  data-price="43.00" data-weight="1.5kg" data-nutrition="Varies" data-secret="Premium matcha"
+                  data-id="190" data-img="cakesimages/Red Velvet  Cupcake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 12 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Zesty Lemon Cupcake.jpg" alt="Zesty Lemon Cupcake">
+              <span class="price-badge">$45.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Zesty Lemon Cupcake</h5>
+              <p class="product-desc">Lemon Flavoured Cupcake.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.4kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$45.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Zesty Lemon Cupcake" data-price="45.00"
+                  data-weight="1.4kg" data-nutrition="Varies" data-secret="Oreo crust" data-id="191"
+                  data-img="cakesimages/Zesty Lemon Cupcake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 13 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Salted Caramel Cupcake.jpg " alt="Salted Caramel Cupcake ">
+              <span class="price-badge">$42.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Salted Caramel Cupcake </h5>
+              <p class="product-desc">Gourmet Caramel Cupcakes.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.3kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$42.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Salted Caramel Cupcake "
+                  data-price="42.00" data-weight="1.3kg" data-nutrition="Varies" data-secret="Tangy passion fruit"
+                  data-id="192" data-img="cakesimages/Salted Caramel Cupcake.jpg ">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 14 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Cookies & Cream Cupcake.jpg" alt="Cookies & Cream Cupcake">
+              <span class="price-badge">$36.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Cookies & Cream Cupcake</h5>
+              <p class="product-desc">Cookies & Cream Cupcakes.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$36.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Cookies & Cream Cupcake" data-price="36.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Rich butterscotch" data-id="183"
+                  data-img="cakesimages/Cookies & Cream Cupcake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 15 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Fresh Strawberry Cupcake.jpg" alt="Fresh Strawberry Cupcake">
+              <span class="price-badge">$41.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Fresh Strawberry Cupcake</h5>
+              <p class="product-desc">Fresh Strawberry Cupcak.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.6kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$41.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Fresh Strawberry Cupcake"
+                  data-price="41.00" data-weight="1.6kg" data-nutrition="Varies" data-secret="Refreshing mint"
+                  data-id="194" data-img="cakesimages/Fresh Strawberry Cupcake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 16 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Espresso Coffee Cupcake.jpg " alt="Espresso Coffee Cupcake ">
+              <span class="price-badge">$37.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Espresso Coffee Cupcake </h5>
+              <p class="product-desc">Coffee Flavoured Cupcake.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.4kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$37.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Espresso Coffee Cupcake " data-price="37.00"
+                  data-weight="1.4kg" data-nutrition="Varies" data-secret="Coconut layers" data-id="195"
+                  data-img="cakesimages/Espresso Coffee Cupcake.jpg ">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <h2 class="section-title" id="firstCard">Brownie</h2>
+
+        <!-- Default effect -->
+        <div id="Brownie" class="product-banner">
+          <img src="cakesimages/Brownie banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+
+        <!-- Item 17 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Classic Chocolate Brownie.jpg" alt="Classic Chocolate Brownie">
+              <span class="price-badge">$34.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Classic Chocolate Brownie</h5>
+              <p class="product-desc">Chocolate Brownie.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.3kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$34.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Classic Chocolate Brownie" data-price="34.00"
+                  data-weight="1.3kg" data-nutrition="Varies" data-secret="Moist banana cake" data-id="196"
+                  data-img="cakesimages/Classic Chocolate Brownie.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 18 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Almond Brownie.jpg" alt="Almond Brownie">
+              <span class="price-badge">$46.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Almond Brownie</h5>
+              <p class="product-desc">Homemade Almond Brownie.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$46.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Almond Brownie" data-price="46.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Delicate pistachio flavor" data-id="197"
+                  data-img="cakesimages/Almond Brownie.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 19 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Red Velvet Brownie.jpg" alt="Red Velvet Brownie">
+              <span class="price-badge">$48.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Red Velvet Brownie</h5>
+              <p class="product-desc">Classic Italian tiramisu.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$48.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Red Velvet Brownie" data-price="48.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Mascarpone layers" data-id="198"
+                  data-img="cakesimages/Red Velvet Brownie.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 20 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Peanut Butter Brownie.jpg" alt="Peanut Butter Brownie">
+              <span class="price-badge">$39.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Peanut Butter Brownie</h5>
+              <p class="product-desc">Classic Peanut Butter Brownie.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.4kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$39.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Peanut Butter Brownie" data-price="39.00"
+                  data-weight="1.4kg" data-nutrition="Varies" data-secret="Fresh blueberries" data-id="199"
+                  data-img="cakesimages/Peanut Butter Brownie.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+          <h2 class="section-title" id="firstCard"> Tea Cake</h2>
+
+        <!-- Default effect -->
+        <div id="Tea-Cake" class="product-banner">
+          <img src="cakesimages/tea-cake banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+
+        <!-- Item 21 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Lemon Loaf Cake.jpg" alt="Lemon Loaf Cake">
+              <span class="price-badge">$34.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Lemon Loaf Cake</h5>
+              <p class="product-desc">Moist Lemon Loaf Cake.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.3kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$34.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Lemon Loaf Cake" data-price="34.00"
+                  data-weight="1.3kg" data-nutrition="Varies" data-secret="Moist banana cake" data-id="200"
+                  data-img="cakesimages/Lemon Loaf Cake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 22 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Chocolate Chip Tea Cake.jpg " alt="Chocolate Chip Tea Cake ">
+              <span class="price-badge">$46.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Chocolate Chip Tea Cake </h5>
+              <p class="product-desc">Chocolate Chip Tea Cake.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 8-10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$46.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Chocolate Chip Tea Cake " data-price="46.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Delicate pistachio flavor" data-id="201"
+                  data-img="cakesimages/Chocolate Chip Tea Cake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 23 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/Vanilla Pound Cake.jpg" alt="Vanilla Pound Cake">
+              <span class="price-badge">$48.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Vanilla Pound Cake</h5>
+              <p class="product-desc">Fresh Vanilla Cake Loaf.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.5kg</li>
+                <li>Serves: 10</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$48.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Vanilla Pound Cake" data-price="48.00"
+                  data-weight="1.5kg" data-nutrition="Varies" data-secret="Mascarpone layers" data-id="202"
+                  data-img="cakesimages/Vanilla Pound Cake.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 24 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media">
+              <img src="cakesimages/2. Banana Bread (Tea Cake).jpg" alt="Banana Bread (Tea Cake)">
+              <span class="price-badge">$39.00</span>
+            </div>
+            <div class="product-body">
+              <h5 class="product-title">Banana Bread (Tea Cake)</h5>
+              <p class="product-desc">Classic Banana Bread.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 1.4kg</li>
+                <li>Serves: 8</li>
+              </ul>
+              <div class="d-flex align-items-center">
+                <span class="muted small">$39.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Banana Bread (Tea Cake)" data-price="39.00"
+                  data-weight="1.4kg" data-nutrition="Varies" data-secret="Fresh blueberries" data-id="203"
+                  data-img="cakesimages/2. Banana Bread (Tea Cake).jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="stickyArrow" class="d-none">
+    <a href="#">
+      <img src="homepageimages/arrow.png" alt="" class="bg-gold img-fluid" style="width: 40px; height: 40px;">
+    </a>
+  </div>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+
+    <footer class="py-4 text-center">
+      <div class="container text-white">© 2025 London Bakers & Sweets — All Rights Reserved</div>
+    </footer>
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top d-none">&#8679;</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chocolates — London Bakers & Sweets</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="logo/logo.png" alt="logo" class="logo me-2">
+      <span class="brand-text">London Bakers & Sweets</span>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Products</a>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="bakery.html#bakerys">Bakery Items</a></li>
+            <li><a class="dropdown-item" href="sweets.html#sweets">Sweets</a></li>
+            <li><a class="dropdown-item" href="hampers.html#hampers">Gift Hampers</a></li>
+            <li><a class="dropdown-item" href="cake.html#cakes">Cakes</a></li>
+            <li><a class="dropdown-item" href="chocolate.html#chcolates">Chocolates</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <li class="nav-item" id="nav-account">
+          <a class="nav-link" href="login.html"></a>
+        </li>
+        <li class="nav-item"><a class="nav-link position-relative" href="cart.html">
+            <i class="ri-shopping-cart-2-line"></i>
+            <span id="cart-count" class="badge bg-gold rounded-pill ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="margin-top: 85px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="homepageimages/chocolate.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/cake.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+      <div class="carousel-item">
+        <img src="homepageimages/bakery.baner.gif" class="d-block w-100 " style="height: 450px;" alt="baner">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <!-- product bar -->
+  <div id="stickyChocolates" class="sticky-chocolates">
+    <div class="container py-2">
+      <div class="row g-0 text-center"> <!-- g-0: removes column gap -->
+
+        <a href="#Cadbury" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name" i>Cadbury</p>
+          </div>
+        </a>
+
+        <a href="#Nestlé" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name">Nestlé</p>
+          </div>
+        </a>
+
+        <a href="#Ferrero Rocher" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name">Ferrero Rocher</p>
+          </div>
+        </a>
+
+        <a href="#Hershey’s" class="text-decoration-none col-6 col-md-3">
+          <div class="choco-box">
+            <p class="choco-name">Hershey’s</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+  <!-- Main Chocolate Section -->
+  <main class="py-5" id="chcolates">
+    <div class="container">
+      <div class="hero text-center">
+        <div class="container">
+          <h1 class="display-4">Decadent Chocolate Collection</h1>
+          <p class="lead">Indulge in our premium chocolate creations.</p>
+        </div>
+      </div>
+      
+
+        <h2 class="section-title" id="firstCard">Cadbury</h2>
+
+        <!-- Default effect -->
+        <div id="Cadbury" class="product-banner">
+          <img src="chocolateimages/cadbury banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+      <div class="row g-4">
+
+        <!-- Chocolate Items 1–20 -->
+
+        <!-- Item 1 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Bournville.jpg"
+                alt="Bournville"><span class="price-badge">$5.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Bournville</h5>
+              <p class="product-desc">Cadbury Bournville.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$5.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Bournville"
+                  data-price="5.00" data-weight="50g" data-nutrition="250 kcal" data-secret="Rich ganache"
+                  data-img="chocolateimages/Bournville.jpg" data-id="204">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Dairy Milk.jpg" alt="Dairy Milk"><span
+                class="price-badge">$4.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Dairy Milk</h5>
+              <p class="product-desc">Cadbury Dairy Milk.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$4.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Dairy Milk"
+                  data-price="4.50" data-weight="50g" data-nutrition="240 kcal" data-secret="Velvety milk chocolate"
+                  data-id="205" data-img="chocolateimages/Dairy Milk.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Perk.jpg" alt="Perk"><span
+                class="price-badge">$4.75</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Perk</h5>
+              <p class="product-desc">Cadbury Perk.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$4.75</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Perk"
+                  data-price="4.75" data-weight="50g" data-nutrition="260 kcal" data-secret="Creamy white chocolate"
+                  data-id="206" data-img="chocolateimages/Perk.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Fuse.jpg" alt="Fuse"><span
+                class="price-badge">$6.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Fuse</h5>
+              <p class="product-desc">Cadbury Fuse.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Fuse"
+                  data-price="6.00" data-weight="60g" data-nutrition="300 kcal" data-secret="Hazelnut praline"
+                  data-id="207" data-img="chocolateimages/Fuse.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Cadbury 5 Star.jpg" alt="Cadbury 5 Star"><span
+                class="price-badge">$5.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">5 Star</h5>
+              <p class="product-desc">Cadbury 5 Star.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$5.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Cadbury 5 Star" data-price="5.50"
+                  data-weight="55g" data-nutrition="270 kcal" data-secret="Caramel center" data-id="208"
+                  data-img="chocolateimages/Cadbury 5 Star.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Cadbury Munch.jpg " alt="Cadbury Munch "><span
+                class="price-badge">$5.25</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Munch </h5>
+              <p class="product-desc">Cadbury Munch.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$5.25</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Cadbury Munch " data-price="5.25"
+                  data-weight="50g" data-nutrition="250 kcal" data-secret="Refreshing mint" data-id="209"
+                  data-img="chocolateimages/Cadbury Munch.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Cadbury Silk.jpg " alt="Cadbury Silk "><span
+                class="price-badge">$5.75</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Silk </h5>
+              <p class="product-desc">Cadbury Silk .</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 50g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$5.75</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Cadbury Silk " data-price="5.75"
+                  data-weight="50g" data-nutrition="260 kcal" data-secret="Orange zest flavor" data-id="210"
+                  data-img="chocolateimages/Cadbury Silk.jpg ">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Items 8–20 are updated similarly with correct data-img filenames -->
+        <!-- For brevity, you can continue with the same pattern as above for each chocolate item -->
+
+        <!-- Item 8 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Dairy Milk Caramel.jpg" alt="Dairy Milk Caramel"><span
+                class="price-badge">$6.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Dairy Milk Caramel</h5>
+              <p class="product-desc">Cadbury Dairy Milk Caramel.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Dairy Milk Caramel" data-price="6.00"
+                  data-weight="60g" data-nutrition="300 kcal" data-secret="Hazelnut pieces" data-id="211"
+                  data-img="chocolateimages/Dairy Milk Caramel.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+                <h2 class="section-title" id="firstCard">Nestlé</h2>
+
+        <!-- Default effect -->
+        <div id="Nestlé" class="product-banner">
+          <img src="chocolateimages/After Eight banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/KitKat.jpg" alt="KitKat"><span
+                class="price-badge">$5.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">KitKat</h5>
+              <p class="product-desc">Nestlé KitKat.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$5.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="KitKat" data-price="5.50"
+                  data-weight="55g" data-nutrition="280 kcal" data-secret="Coconut filling" data-id="212"
+                  data-img="chocolateimages/KitKat.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Aero.jpg" alt="Aero"><span
+                class="price-badge">$6.25</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Aero</h5>
+              <p class="product-desc">Nestlé Aero.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.25</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Aero"
+                  data-price="6.25" data-weight="60g" data-nutrition="310 kcal" data-secret="Peanut butter center"
+                  data-id="213" data-img="chocolateimages/Aero.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 11 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Milkybar.jpg" alt="Milkybar"><span
+                class="price-badge">$6.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Milkybar</h5>
+              <p class="product-desc">Nestlé Milkybar.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Milkybar" data-price="6.50"
+                  data-weight="55g" data-nutrition="280 kcal" data-secret="Espresso infused" data-id="214"
+                  data-img="chocolateimages/Milkybar.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 12 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/After Eight.jpg" alt="After Eight"><span
+                class="price-badge">$6.75</span></div>
+            <div class="product-body">
+              <h5 class="product-title">After Eight</h5>
+              <p class="product-desc">Nestlé After Eight.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.75</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="After Eight"
+                  data-price="6.75" data-weight="55g" data-nutrition="290 kcal" data-secret="Orange ganache"
+                  data-id="215" data-img="chocolateimages/After Eight.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+                <h2 class="section-title" id="firstCard">Ferrero Rocher</h2>
+
+        <!-- Default effect -->
+        <div id="Ferrero Rocher" class="product-banner">
+          <img src="chocolateimages/Ferrero banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+
+        <!-- Item 13 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Ferrero Rocher Classic.jpg" alt="Ferrero Rocher"><span
+                class="price-badge">$7.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Rocher Classic</h5>
+              <p class="product-desc">Ferrero Rocher Classic.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$7.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name=" Rocher Classic"
+                  data-price="7.00" data-weight="60g" data-nutrition="310 kcal" data-secret="Almond praline"
+                  data-id="216" data-img="chocolateimages/Ferrero Rocher Classic.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 14 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Ferrero Rondnoir.jpg" alt="Ferrero Rondnoir"><span
+                class="price-badge">$6.80</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Ferrero Rondnoir</h5>
+              <p class="product-desc">Dark chocolate crisp pearl.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.80</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Ferrero Rondnoir" data-price="6.80"
+                  data-weight="55g" data-nutrition="285 kcal" data-secret="Berry ganache" data-id="217"
+                  data-img="chocolateimages/Ferrero Rondnoir.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 15 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Ferrero Raffaello.jpg" alt="Ferrero Raffaello"><span
+                class="price-badge">$6.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Ferrero Raffaello</h5>
+              <p class="product-desc">Coconut & almond treat.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Ferrero Raffaello" data-price="6.50"
+                  data-weight="55g" data-nutrition="285 kcal" data-secret="Ginger infused" data-id="218"
+                  data-img="chocolateimages/Ferrero Raffaello.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 16 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Ferrero Collection.jpg" alt="Ferrero Collection"><span
+                class="price-badge">$7.25</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Ferrero Collection</h5>
+              <p class="product-desc">Rocher, Rondnoir box.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$7.25</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Ferrero Collection" data-price="7.25"
+                  data-weight="55g" data-nutrition="300 kcal" data-secret="Rum infused" data-id="219"
+                  data-img="chocolateimages/Ferrero Collection.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+        <h2 class="section-title" id="firstCard">Hershey’s</h2>
+
+        <!-- Default effect -->
+        <div id="Hershey’s" class="product-banner">
+          <img src="chocolateimages/Hershey’s banner.jpg" alt="Banner image">
+          <div class="banner-overlay"></div>
+          <div class="golden-shine"></div>
+        </div>
+        <!-- Item 17 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Hershey’s Milk Chocolate Bar.jpg" alt="Hershey’s Milk Chocolate Bar"><span
+                class="price-badge">$6.90</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Milk Chocolate Bar</h5>
+              <p class="product-desc">Classic creamy chocolate.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$6.90</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Milk Chocolate Bar" data-price="6.90"
+                  data-weight="60g" data-nutrition="310 kcal" data-secret="Crunchy peanuts" data-id="220"
+                  data-img="chocolateimages/Hershey’s Milk Chocolate Bar.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 18 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Hershey’s Kisses.jpg" alt="Hershey’s Kisses"><span
+                class="price-badge">$7.00</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Hershey’s Kisses</h5>
+              <p class="product-desc">Small teardrop-shaped.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$7.00</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Hershey’s Kisses"
+                  data-price="7.00" data-weight="55g" data-nutrition="290 kcal" data-secret="Mint ganache" data-id="221"
+                  data-img="chocolateimages/Hershey’s Kisses.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 19 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Hershey’s Special Dark Chocolate.jpg" alt="Hershey’s Special Dark Chocolate"><span
+                class="price-badge">$7.50</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Special Dark Chocolate</h5>
+              <p class="product-desc">Best dark chocolate bar.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 60g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$7.50</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Hershey’s Special Dark Chocolate"
+                  data-price="7.50" data-weight="60g" data-nutrition="320 kcal" data-secret="Caramel & pecans"
+                  data-id="222" data-img="chocolateimages/Hershey’s Special Dark Chocolate.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 20 -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="product-card">
+            <div class="card-media"><img src="chocolateimages/Hershey’s Nuggets.jpg" alt="Hershey’s Nuggets"><span
+                class="price-badge">$7.25</span></div>
+            <div class="product-body">
+              <h5 class="product-title">Hershey’s Nuggets</h5>
+              <p class="product-desc">Small chunky pieces.</p>
+              <ul class="small muted mb-2">
+                <li>Weight: 55g</li>
+                <li>Serves: 1</li>
+              </ul>
+              <div class="d-flex align-items-center"><span class="muted small">$7.25</span>
+                <button class="btn btn-sm btn-gold ms-auto add-to-cart" data-name="Hershey’s Nuggets"
+                  data-price="7.25" data-weight="55g" data-nutrition="300 kcal" data-secret="Sea salt caramel"
+                  data-id="223" data-img="chocolateimages/Hershey’s Nuggets.jpg">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+
+  <div id="stickyArrow" class="d-none">
+    <a href="#">
+      <img src="homepageimages/arrow.png" alt="" class="bg-gold img-fluid" style="width: 40px; height: 40px;">
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h3>London Bakers</h3>
+        <p>We bake happiness into every bite! Freshly baked goodies delivered with love and care.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h4>Contact</h4>
+        <p>Email: info@londonbakers.com</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Baker Street, London, UK</p>
+      </div>
+
+      <div class="footer-section social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/"><i class="ri-facebook-line"></i></a>
+          <a href="https://www.instagram.com/"><i class="ri-instagram-line"></i></a>
+          <a href="https://x.com/"><i class="ri-twitter-line"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 London Bakers. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" class="scroll-top d-none">&#8679;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+<script>
+ 
+</script>
+
+
+</body>
+
+</html>
